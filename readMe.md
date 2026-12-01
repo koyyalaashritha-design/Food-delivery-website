@@ -6,3 +6,5 @@ The Figma file of the Responsive Food Delivery Website can be found on my [websi
 
 This project is used to git practice
 Login page development is in progress
+
+Working on improving the food menu section
