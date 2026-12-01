@@ -5,3 +5,4 @@
 The Figma file of the Responsive Food Delivery Website can be found on my [website](https://codevoweb.com/lc26-build-food-ordering-website-html-css-javascript)
 
 This project is used to git practice
+Login page development is in progress
